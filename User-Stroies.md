@@ -66,4 +66,4 @@
 
 ### BONUS FEATURES
 
-* Search, TV shows
+* Search, TV shows, Theme Changer
