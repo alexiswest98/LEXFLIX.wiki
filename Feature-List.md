@@ -27,6 +27,12 @@
 ## Hosting on Heroku/Render 
 
 ## Upcoming Features
-   ### TV Shows
-   ### Search
-   ### Theme Changer
+### TV Shows
+
+* Logged in Users can view all the TV Shows in the database based by genre/recommended interest.
+* Logged in Users can see TV show details details.
+* Logged in Users can switch to see different TV show details based off seasons.
+* Logged in Users can make reviews, edit reviews, delete reviews for specific TV Shows. 
+
+### Search
+### Theme Changer
