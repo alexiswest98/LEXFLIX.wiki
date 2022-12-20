@@ -26,6 +26,7 @@
 
 ## Hosting on Heroku/Render 
 
-## TV Shows
-## Search
-## Theme Changer
+## Upcoming Features
+### TV Shows
+### Search
+### Theme Changer
