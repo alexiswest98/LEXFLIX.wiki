@@ -34,5 +34,18 @@
 * Logged in Users can switch to see different TV show details based off seasons.
 * Logged in Users can make reviews, edit reviews, delete reviews for specific TV Shows. 
 
+### Profiles
+
+* Logged in Users can make different profiles for their friends/ family members.
+* Logged in Users can edit their names for their profile and profile avatar.
+* Logged in Users can delete profiles. 
+* Logged in view all the profiles and view the differences in their home pages/ my-list pages.
+
 ### Search
+
+* Logged in Users can search through all the Movies and TV Shows in the database.
+* The search bar may help the user with suggested titles that match the search.
+
 ### Theme Changer
+
+* Logged in Users can change the color theme for the pages accessed when they're logged in.
