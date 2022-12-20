@@ -45,7 +45,3 @@
 
 * Logged in Users can search through all the Movies and TV Shows in the database.
 * The search bar may help the user with suggested titles that match the search.
-
-### Theme Changer
-
-* Logged in Users can change the color theme for the pages accessed when they're logged in.
